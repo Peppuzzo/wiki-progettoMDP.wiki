@@ -1,4 +1,5 @@
-Home
+Shadows of the Wild – Wiki ufficiale del Progetto GDR
+---
 Fabrizio Fornari edited this page on Mar 27 · 5 revisions
 📘 Welcome to the MDP-MGC-2526 wiki!
 🧾 Descrizione
