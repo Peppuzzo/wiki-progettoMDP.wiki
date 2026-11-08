@@ -21,7 +21,7 @@ Breve descrizione del progetto:
 - 🤖 [Uso dell'AI](Uso-dell-AI)
 - 📈 [Miglioramenti Futuri](Miglioramenti-Futuri)
 - 📚 [Strumenti e Metodologie](Strumenti-e-Metodologie)
-🚀 Avvio rapido
+- 🚀 Avvio rapido
 ```bash
 git clone <url-della-tua-repo>
 cd <nome-cartella-repo>
