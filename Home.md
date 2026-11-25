@@ -1,12 +1,11 @@
 Shadows of the Wild – Wiki ufficiale del Progetto GDR
 ---
-Fabrizio Fornari edited this page on Mar 27 · 5 revisions
-📘 Welcome to the MDP-MGC-2526 wiki!
-🧾 Descrizione
-Breve descrizione del progetto:
+📘 Benvenuta nella RPG wiki!
+-
+🧾 Breve descrizione del progetto:
 - Tipologia di gioco di ruolo sviluppato: Gioco di ruolo (GDR) a turni con interfaccia grafica
-- Ambientazione e idea principale: [Inserisci qui la tua ambientazione, es. Un'avventura fantasy dungeon crawler]
-- Obiettivo del progetto: Sviluppare un'applicazione Java robusta rispettando i principi SOLID, architetture pulite, testing con JUnit e GUI JavaFX.
+- Ambientazione e idea principale: Dungeon Crawler a griglia (Grid-Based)
+- Obiettivo del progetto: Architettura pulita, separazione netta delle responsabilità tra logica di business (Model) e interfaccia grafica (View/Controller con JavaFX) e persistenza con l'applicazione dei principi SOLID-CLEAN CODE e del pattern MVC 
 📑 Indice della Wiki
 - 🎯 [Requisiti e Traccia](Requisiti-e-Traccia)
 - 🎮 [Funzionalità](Funzionalita)
@@ -23,7 +22,7 @@ Breve descrizione del progetto:
 - 📚 [Strumenti e Metodologie](Strumenti-e-Metodologie)
 - 🚀 Avvio rapido
 ```bash
-git clone <url-della-tua-repo>
+git clone <https://github.com/Peppuzzo/shadows-of-the-wild.git>
 cd <nome-cartella-repo>
 ./gradlew build
 ./gradlew run
