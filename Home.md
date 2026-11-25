@@ -1,28 +1,28 @@
-Shadows of the Wild – Wiki ufficiale del Progetto GDR
+Shadows of the Wild – Official RPG Project Wiki
 ---
-📘 Benvenuta nella RPG wiki!
+📘 Welcome to the RPG wiki!
 -
-🧾 Breve descrizione del progetto:
-- Tipologia di gioco di ruolo sviluppato: Gioco di ruolo (GDR) a turni con interfaccia grafica
-- Ambientazione e idea principale: Dungeon Crawler a griglia (Grid-Based)
-- Obiettivo del progetto: Architettura pulita, separazione netta delle responsabilità tra logica di business (Model) e interfaccia grafica (View/Controller con JavaFX) e persistenza con l'applicazione dei principi SOLID-CLEAN CODE e del pattern MVC 
-📑 Indice della Wiki
-- 🎯 [Requisiti e Traccia](Requisiti-e-Traccia)
-- 🎮 [Funzionalità](Funzionalita)
-- 🏗️ [Architettura](Architettura)
-- 🧠 [Responsabilità delle Classi](Responsabilita-delle-Classi)
-- 🔌 [Interfacce e Astrazioni](Interfacce-e-Astrazioni)
-- 🧩 [Principi SOLID](Principi-SOLID)
-- 💾 [Persistenza dei Dati](Persistenza-dei-Dati)
-- 🖥️ [Interfaccia Grafica](Interfaccia-Grafica)
-- 🔄 [Estendibilità](Estendibilita)
-- ⚠️ [Problemi e Soluzioni](Problemi-e-Soluzioni)
-- 🤖 [Uso dell'AI](Uso-dell-AI)
-- 📈 [Miglioramenti Futuri](Miglioramenti-Futuri)
-- 📚 [Strumenti e Metodologie](Strumenti-e-Metodologie)
-- 🚀 Avvio rapido
+🧾 Project Overview:
+- Type of RPG developed: Turn-based Role-Playing Game (RPG) with a graphical user interface (GUI)
+- Setting and core concept: Grid-based dungeon crawler
+- Project objective: Clean architecture, clear separation of concerns between business logic (Model) and the graphical interface (View/Controller using JavaFX), and data persistence—all while applying SOLID principles, Clean Code practices, and the MVC pattern.
+📑 Wiki Table of Contents
+- 🎯 [Requirements and Project Brief](Requisiti-e-Traccia)
+- 🎮 [Features](Funzionalita)
+- 🏗️ [Architecture](Architettura)
+- 🧠 [Class Responsibilities](Responsabilita-delle-Classi)
+- 🔌 [Interfaces and Abstractions](Interfacce-e-Astrazioni)
+- 🧩 [SOLID Principles](Principi-SOLID)
+- 💾 [Data Persistence](Persistenza-dei-Dati)
+- 🖥️ [Graphical User Interface](Interfaccia-Grafica)
+- 🔄 [Extensibility](Estendibilita)
+- ⚠️ [Issues and Solutions](Problemi-e-Soluzioni)
+- 🤖 [Use of AI](Uso-dell-AI)
+- 📈 [Future Improvements](Miglioramenti-Futuri)
+- 📚 [Tools and Methodologies](Strumenti-e-Metodologie)
+- 🚀 Quick Start
 ```bash
 git clone <https://github.com/Peppuzzo/shadows-of-the-wild.git>
-cd <nome-cartella-repo>
+cd <repo-folder-name>
 ./gradlew build
 ./gradlew run
