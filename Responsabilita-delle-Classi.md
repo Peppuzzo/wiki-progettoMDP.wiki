@@ -1,0 +1,1 @@
+la classe AbstractActor (attualmente) ha un metodo protected in modo tale che il Player espnonga solo il metodo pubblico per fare in modo che si curi.
